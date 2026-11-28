@@ -2,6 +2,15 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-11-28 — Daily update
+1 injury update (Mirković gamesRemaining 4→3). No new mock draft boards since last check (Tankathon ~Nov 22, CBS Sports Nov 23, NBA Draft Room 2.0 Nov 23, ESPN Nov 5). No rank changes. 79 active prospects (84 entries, 5 withdrawn).
+
+### Injuries
+- **UPDATED: David Mirković** (#20, Illinois, Broken Foot): gamesRemaining 4→3. Illinois played Black Friday game Nov 27 vs Western Kentucky (won 116-76); Mirković did not play. Source: [fightingillini.com](https://fightingillini.com/news/2026/11/27/mens-basketball-no-4-illinois-overpowers-western-kentucky-116-76).
+- Unchanged: Avdalas (#58, Fractured Wrist, 25 games); Khamenia (#60, Foot Injury, 23 games); McCoy Jr. (#40, Torn ACL, 82 games, out for season); Toppin (withdrawn, Torn ACL, 38 games).
+
+Sources checked: [Tankathon big board](https://www.tankathon.com/big-board) (~Nov 22, no update); [CBS Sports big board](https://www.cbssports.com/nba/draft/prospect-rankings/) (Nov 23, no update); [NBA Draft Room 2.0](https://nbadraftroom.com/2027-nba-draft-big-board-2-0/) (Nov 23, no update); [ESPN top 100](https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects) (Nov 5, no update); [covers.com injuries](https://www.covers.com/college-basketball/injuries); [fightingillini.com](https://fightingillini.com/news/2026/11/27/mens-basketball-no-4-illinois-overpowers-western-kentucky-116-76).
+
 ## 2026-11-27 — Daily update
 1 injury cleared (Jordan Smith Jr.). No rank changes (no new boards since Nov 23 Tankathon/CBS Sports/NBA Draft Room 2.0, all already incorporated in yesterday's re-rank). 79 active prospects (84 entries, 5 withdrawn). Solo Ball returned to play for UConn on Nov 26 but not reinstated — not yet appearing on any top-60 board.
 
