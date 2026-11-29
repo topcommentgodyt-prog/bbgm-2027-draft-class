@@ -917,9 +917,12 @@
     "background": "plain",
     "hometown": "Melbourne, FL",
     "born": "2008-08-13",
-    "injury": null,
+    "injury": {
+      "type": "Lower Body",
+      "gamesRemaining": 3
+    },
     "status": "active",
-    "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://miamihurricanes.com/sports/mbball/roster/player/caleb-gaskins"
+    "notes": "2026-11-29: Lower body injury (Questionable) reported on covers.com injury report Nov 25. No specific injury type or timeline stated. Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://miamihurricanes.com/sports/mbball/roster/player/caleb-gaskins"
   },
   {
     "rank": 52,

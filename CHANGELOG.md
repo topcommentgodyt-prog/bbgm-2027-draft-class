@@ -2,6 +2,18 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-11-29 — Daily update
+1 new injury (Caleb Gaskins, Miami, Lower Body). No new mock draft boards since Nov 23 (Tankathon ~Nov 22, CBS Sports Nov 23, NBA Draft Room 2.0 Nov 23, ESPN Nov 5). No rank changes. 79 active prospects (84 entries, 5 withdrawn).
+
+### Injuries
+- **NEW: Caleb Gaskins** (Miami, PF, #51): Lower Body, gamesRemaining 3. Listed as Questionable on covers.com injury report (stamp Wed Nov 25); no specific injury type or return timeline stated. Miami's injury report has been active throughout November (Marcus Allen also Out/ACL all season). Source: [covers.com NCAAB injury report](https://www.covers.com/sport/basketball/ncaab/injuries) (Nov 28, 2026).
+- Unchanged: Mirković (#20, Broken Foot, 3 games; Illinois next game Dec 4 at UConn); Avdalas (#58, Fractured Wrist, 25 games); Khamenia (#60, Foot Injury, 23 games); McCoy Jr. (#40, Torn ACL, 82 games, out for season); Toppin (withdrawn, Torn ACL, 38 games).
+
+### Notable — not an injury change
+- **Tyran Stokes (Kansas, #1):** Listed "Probable - Ankle, bone bruise (Mon Nov 16)" on covers.com. This entry predates his Nov 18 lower leg exit vs UNLV; he subsequently played in the Players Era final (22 pts/11 reb). Likely a stale covers.com entry — no formal injury recorded. Will monitor.
+
+Sources checked: [Tankathon big board](https://www.tankathon.com/big-board) (~Nov 22, no update); [CBS Sports big board](https://www.cbssports.com/nba/draft/prospect-rankings/) (Nov 23, no update); [NBA Draft Room 2.0](https://nbadraftroom.com/2027-nba-draft-big-board-2-0/) (Nov 23, no update); [ESPN top 100](https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects) (Nov 5, no update); [Bleacher Report 2-round mock](https://bleacherreport.com/articles/25534075-new-2027-nba-mock-draft-full-2-round-predictions-pro-comps) (Wasserman, Nov 17, no update); [FanSided mock](https://fansided.com/nba/2027-nba-mock-draft-tyran-stokes-stakes-no-1-claim-warriors-grab-steph-replacement) (Kline, Nov 20, no update); [covers.com injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Nov 28); [fantasydata.com Illinois schedule](https://fantasydata.com/ncaa-basketball/illinois-fighting-illini-schedule) (Illinois next game Dec 4, Mirković unchanged at 3g).
+
 ## 2026-11-28 — Daily update
 1 injury update (Mirković gamesRemaining 4→3). No new mock draft boards since last check (Tankathon ~Nov 22, CBS Sports Nov 23, NBA Draft Room 2.0 Nov 23, ESPN Nov 5). No rank changes. 79 active prospects (84 entries, 5 withdrawn).
 
