@@ -2,6 +2,11 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-11-29 — Daily update (second check)
+No changes. No new boards since Nov 23, no withdrawals or additions found, no injury changes. Pulled the earlier 11-27/28/29 runs first. 79 active prospects.
+
+Sources checked: [NBA Draft Room 2.0](https://nbadraftroom.com/2027-nba-draft-big-board-2-0/); [CBS Sports big board](https://www.cbssports.com/nba/news/2027-nba-draft-big-board-quentin-coleman-tyran-stokes-ivan-kharchenkov/); [ESPN top 100](https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects); [Illinois vs WKU coverage](https://www.archysport.com/2026/11/illinois-beats-western-kentucky-116-76-for-fifth-straight-win/) (Mirković still out, 3 games already recorded); [Hoops Rumors 2027 draft](https://www.hoopsrumors.com/2027-nba-draft).
+
 ## 2026-11-29 — Daily update
 1 new injury (Caleb Gaskins, Miami, Lower Body). No new mock draft boards since Nov 23 (Tankathon ~Nov 22, CBS Sports Nov 23, NBA Draft Room 2.0 Nov 23, ESPN Nov 5). No rank changes. 79 active prospects (84 entries, 5 withdrawn).
 
