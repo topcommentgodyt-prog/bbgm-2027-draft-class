@@ -2,6 +2,11 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-11-30 — Daily update
+No changes. No new boards since Nov 23, no withdrawals or additions, no injury changes. Miami's last game was Nov 27 (next Dec 2); Illinois next game Dec 4 at UConn — Mirković remains at 3 games. All other injuries unchanged. 79 active prospects (84 entries, 5 withdrawn).
+
+Sources checked: [NBA Draft Room 2.0](https://nbadraftroom.com/2027-nba-draft-big-board-2-0/) (Nov 23, no V.3 yet); [CBS Sports big board](https://www.cbssports.com/nba/news/2027-nba-draft-big-board-quentin-coleman-tyran-stokes-ivan-kharchenkov/) (Nov 23, no update); [ESPN top 100](https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects) (Nov 5, no update); [No Ceilings BIG Board V.2](https://noceilingsbasketball.com/big-boards/2027-nba-draft-big-board-2-0/) (Nov 8, no V.3 yet); [covers.com NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Nov 30).
+
 ## 2026-11-29 — Daily update (second check)
 No changes. No new boards since Nov 23, no withdrawals or additions found, no injury changes. Pulled the earlier 11-27/28/29 runs first. 79 active prospects.
 
