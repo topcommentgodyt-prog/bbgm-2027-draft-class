@@ -2,6 +2,24 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-01 — Daily update
+3 rank changes (Tankathon updated Nov 28, newly incorporated). No new boards since (ESPN Nov 5, CBS Sports Nov 23, NBA Draft Room 2.0 Nov 23, No Ceilings Nov 8, Bleacher Report Nov 17 — all unchanged). No injury changes. No withdrawals or additions. 79 active prospects (84 entries, 5 withdrawn).
+
+### Rank changes (Tankathon Nov 28 board incorporated)
+Tankathon published their updated big board on Nov 28 — this was missed by the Nov 28 and Nov 29 daily checks (cached version returned those days). Re-blend formula: new_consensus = (old × 2 + Tankathon_rank × 1) / 3; threshold ≥ 5 spots.
+
+- **Dylan Mingo** (G League Ignite, SF/SG): **#48 → #41** (+7). Tankathon #26; (48×2+26)/3 = 40.7 → #41.
+- **Stefan Vaaks** (Budućnost, SF): **#62 → #56** (+6). Tankathon #43; (62×2+43)/3 = 55.7 → #56.
+- **Klark Riethauser** (Penn State, PF): **#67 → #60** (+7). Tankathon #47; (67×2+47)/3 = 60.3 → #60.
+
+### Injuries — no changes
+Mirković (#20, Broken Foot, 3 games; Illinois next Dec 4 at UConn); Gaskins (#51, Lower Body, 3 games; Miami next Dec 2); Avdalas (#59, Fractured Wrist, 25 games); Khamenia (#62, Foot Injury, 23 games); McCoy Jr. (#40, Torn ACL, 82 games, out for season); Toppin (withdrawn, Torn ACL, 38 games). Note: Avdalas is now #59 and Khamenia #62 due to Riethauser moving into #60.
+
+### Withdrawn prospects on Tankathon
+Cayden Boozer (Duke, PG, Tank #57) and Tomislav Ivisic (Illinois, C, Tank #60) both appear on the Tankathon Nov 28 board but remain withdrawn — reinstatement requires 2+ current boards and only Tankathon has updated.
+
+Sources checked: [Tankathon big board](https://www.tankathon.com/big-board) (Nov 28 update); [CBS Sports big board](https://www.cbssports.com/nba/news/2027-nba-draft-big-board-quentin-coleman-tyran-stokes-ivan-kharchenkov/) (Nov 23, no update); [NBA Draft Room 2.0](https://nbadraftroom.com/2027-nba-draft-big-board-2-0/) (Nov 23, no update); [ESPN top 100](https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects) (Nov 5, no update); [No Ceilings V.2](https://noceilingsbasketball.com/big-boards/2027-nba-draft-big-board-2-0/) (Nov 8, no V.3); [covers.com NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 1).
+
 ## 2026-11-30 — Daily update
 No changes. No new boards since Nov 23, no withdrawals or additions, no injury changes. Miami's last game was Nov 27 (next Dec 2); Illinois next game Dec 4 at UConn — Mirković remains at 3 games. All other injuries unchanged. 79 active prospects (84 entries, 5 withdrawn).
 

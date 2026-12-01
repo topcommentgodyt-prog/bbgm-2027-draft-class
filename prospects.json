@@ -725,6 +725,24 @@
   },
   {
     "rank": 41,
+    "name": "Dylan Mingo",
+    "pos": "PG",
+    "hgt_in": 77,
+    "weight": 185,
+    "age_nov2026": 18.1,
+    "team": "Baylor",
+    "international": false,
+    "tags": "passer defender handler",
+    "image": "12-dylan-mingo.png",
+    "background": "transparent",
+    "hometown": "Farmingdale, NY",
+    "born": null,
+    "injury": null,
+    "status": "active",
+    "notes": ""
+  },
+  {
+    "rank": 42,
     "name": "Miikka Muurinen",
     "pos": "PF",
     "hgt_in": 83,
@@ -742,7 +760,7 @@
     "notes": ""
   },
   {
-    "rank": 42,
+    "rank": 43,
     "name": "Matas Vokietaitis",
     "pos": "C",
     "hgt_in": 84,
@@ -760,7 +778,7 @@
     "notes": "2026-11-04 WITHDRAWN: dropped off the board, absent from 4+ of 5 current top-60 boards (ESPN, No Ceilings, B/R, FanSided, CBS). 2026-11-17 REACTIVATED: back in the top 60 of current boards (B/R 2-round mock #37, Nov 17; NBA Draft Room #28, Nov 11; Ultimate Big Board consensus #54, 6/13 sources). https://bleacherreport.com/articles/25534075-new-2027-nba-mock-draft-full-2-round-predictions-pro-comps"
   },
   {
-    "rank": 43,
+    "rank": 44,
     "name": "Cameron Houindo",
     "pos": "PF",
     "hgt_in": 81,
@@ -778,7 +796,7 @@
     "notes": ""
   },
   {
-    "rank": 44,
+    "rank": 45,
     "name": "Daniel Jacobsen",
     "pos": "C",
     "hgt_in": 88,
@@ -796,7 +814,7 @@
     "notes": ""
   },
   {
-    "rank": 45,
+    "rank": 46,
     "name": "Abdou Toure",
     "pos": "SG",
     "hgt_in": 77,
@@ -814,7 +832,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5222135"
   },
   {
-    "rank": 46,
+    "rank": 47,
     "name": "Matt Able",
     "pos": "SG",
     "hgt_in": 77,
@@ -832,7 +850,7 @@
     "notes": ""
   },
   {
-    "rank": 47,
+    "rank": 48,
     "name": "Rueben Chinyelu",
     "pos": "C",
     "hgt_in": 82,
@@ -844,24 +862,6 @@
     "image": "42-rueben-chinyelu.png",
     "background": "transparent",
     "hometown": "Nigeria",
-    "born": null,
-    "injury": null,
-    "status": "active",
-    "notes": ""
-  },
-  {
-    "rank": 48,
-    "name": "Dylan Mingo",
-    "pos": "PG",
-    "hgt_in": 77,
-    "weight": 185,
-    "age_nov2026": 18.1,
-    "team": "Baylor",
-    "international": false,
-    "tags": "passer defender handler",
-    "image": "12-dylan-mingo.png",
-    "background": "transparent",
-    "hometown": "Farmingdale, NY",
     "born": null,
     "injury": null,
     "status": "active",
@@ -998,6 +998,24 @@
   },
   {
     "rank": 56,
+    "name": "Stefan Vaaks",
+    "pos": "SG",
+    "hgt_in": 79,
+    "weight": 215,
+    "age_nov2026": 21.5,
+    "team": "Illinois",
+    "international": false,
+    "tags": "shooter scorer",
+    "image": "35-stefan-vaaks.png",
+    "background": "transparent",
+    "hometown": "Tabasalu, Estonia",
+    "born": "2005-05-08",
+    "injury": null,
+    "status": "active",
+    "notes": ""
+  },
+  {
+    "rank": 57,
     "name": "Amare Bynum",
     "pos": "PF",
     "hgt_in": 80,
@@ -1015,7 +1033,7 @@
     "notes": "Added 2026-11-05: ESPN big board 49 (Nov 5), B/R mock 35 (Nov 3). Sophomore. Birth date not found; age from ESPN (19.8). Bio: https://ohiostatebuckeyes.com/sports/basketball/roster/bynum-amare/12380 Headshot: ESPN id 5196946"
   },
   {
-    "rank": 57,
+    "rank": 58,
     "name": "Adonis Ratliff",
     "pos": "PF",
     "hgt_in": 83,
@@ -1034,7 +1052,7 @@
     "notes": "2026-11-26: Added. USC Fr. big, twin of Darius, son of Theo Ratliff; McDonald's All-American from Archbishop Stepinac (White Plains, NY). CBS Sports big board #23 (Nov 23), NBA Draft Room big board 2.0 #24 (Nov 23); not yet on ESPN/Tankathon. Height/weight/hometown from the USC roster (6-11, 244, Atlanta, Ga.); birth date per RealGM. Headshot: USC roster portrait, background removed."
   },
   {
-    "rank": 58,
+    "rank": 59,
     "name": "Neoklis Avdalas",
     "pos": "SF",
     "hgt_in": 81,
@@ -1055,7 +1073,25 @@
     "notes": "2026-11-13: Left UNC vs Georgia game after falling on drive to basket; sustained fractured left wrist. Expected out \"close to two months\" per multiple reports (The Field of 68, Inside Carolina). Out through approximately mid-January 2027. Sources: https://clutchpoints.com/ncaa-basketball/north-carolina-basketball-news-tough-neo-avdalas-injury-update (Bhatnagar, Nov 17) https://www.si.com/college/unc/tar-heels-what-neo-avdalas-injury-means-moving-forward"
   },
   {
-    "rank": 59,
+    "rank": 60,
+    "name": "Klark Riethauser",
+    "pos": "SF",
+    "hgt_in": 80,
+    "weight": 200,
+    "age_nov2026": 18.6,
+    "team": "Élan Chalon",
+    "international": true,
+    "tags": "shooter passer",
+    "image": "41-klark-riethauser.jpg",
+    "background": "plain",
+    "hometown": "Geneva, Switzerland",
+    "born": "2008-03-29",
+    "injury": null,
+    "status": "active",
+    "notes": "2026-11-04 WITHDRAWN: dropped off the board, absent from 4+ of 5 current top-60 boards (ESPN, No Ceilings, B/R, FanSided, CBS). 2026-11-12 REACTIVATED: back in the top 60 of two current mocks (No Ceilings mock V.2 #42, NBA Draft Room 2nd round #48, both Nov 11). https://www.noceilingsnba.com/p/2027-nba-mock-draft-v2 https://nbadraftroom.com/2027-2nd-round/"
+  },
+  {
+    "rank": 61,
     "name": "JoJo Tugler",
     "pos": "PF",
     "hgt_in": 80,
@@ -1073,7 +1109,7 @@
     "notes": ""
   },
   {
-    "rank": 60,
+    "rank": 62,
     "name": "Nikolas Khamenia",
     "pos": "SF",
     "hgt_in": 80,
@@ -1094,7 +1130,7 @@
     "notes": "2026-11-07 REINSTATED: back on ESPN top 60 (rank 50, Nov 5) and No Ceilings V.2 (rank 58, Nov 4). Consensus rank 57. Nov 9 2026: non-contact foot injury vs Wagner, in a walking boot pending MRI/X-ray; Hurley gave no timeline (ESPN, ClutchPoints). gamesRemaining is a placeholder estimate until diagnosis. Nov 13 second check: gamesRemaining set to 30 (6-8 weeks is only the re-evaluation date: 42-56 days, about 21-28 games, plus ramp-up; Hurley expects a return during Big East play). 2026-11-26: no new timeline; re-evaluation window (6-8 weeks from Nov 12 surgery) now ~4-6 weeks away, gamesRemaining 30→23 for elapsed time."
   },
   {
-    "rank": 61,
+    "rank": 63,
     "name": "Na'jai Hines",
     "pos": "C",
     "hgt_in": 83,
@@ -1112,25 +1148,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5292602"
   },
   {
-    "rank": 62,
-    "name": "Stefan Vaaks",
-    "pos": "SG",
-    "hgt_in": 79,
-    "weight": 215,
-    "age_nov2026": 21.5,
-    "team": "Illinois",
-    "international": false,
-    "tags": "shooter scorer",
-    "image": "35-stefan-vaaks.png",
-    "background": "transparent",
-    "hometown": "Tabasalu, Estonia",
-    "born": "2005-05-08",
-    "injury": null,
-    "status": "active",
-    "notes": ""
-  },
-  {
-    "rank": 63,
+    "rank": 64,
     "name": "Miles Byrd",
     "pos": "SG",
     "hgt_in": 78,
@@ -1148,7 +1166,7 @@
     "notes": ""
   },
   {
-    "rank": 64,
+    "rank": 65,
     "name": "Johann Grünloh",
     "pos": "C",
     "hgt_in": 84,
@@ -1166,7 +1184,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5311844"
   },
   {
-    "rank": 65,
+    "rank": 66,
     "name": "Flory Bidunga",
     "pos": "C",
     "hgt_in": 81,
@@ -1184,7 +1202,7 @@
     "notes": ""
   },
   {
-    "rank": 66,
+    "rank": 67,
     "name": "Paul McNeil Jr.",
     "pos": "SG",
     "hgt_in": 77,
@@ -1200,24 +1218,6 @@
     "injury": null,
     "status": "active",
     "notes": ""
-  },
-  {
-    "rank": 67,
-    "name": "Klark Riethauser",
-    "pos": "SF",
-    "hgt_in": 80,
-    "weight": 200,
-    "age_nov2026": 18.6,
-    "team": "Élan Chalon",
-    "international": true,
-    "tags": "shooter passer",
-    "image": "41-klark-riethauser.jpg",
-    "background": "plain",
-    "hometown": "Geneva, Switzerland",
-    "born": "2008-03-29",
-    "injury": null,
-    "status": "active",
-    "notes": "2026-11-04 WITHDRAWN: dropped off the board, absent from 4+ of 5 current top-60 boards (ESPN, No Ceilings, B/R, FanSided, CBS). 2026-11-12 REACTIVATED: back in the top 60 of two current mocks (No Ceilings mock V.2 #42, NBA Draft Room 2nd round #48, both Nov 11). https://www.noceilingsnba.com/p/2027-nba-mock-draft-v2 https://nbadraftroom.com/2027-2nd-round/"
   },
   {
     "rank": 68,
