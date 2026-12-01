@@ -2,6 +2,14 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-01 — Daily update (second check)
+1 injury cleared (Caleb Gaskins). No withdrawals, additions or further rank changes after the morning Tankathon re-blend; no new boards found (NBADraft.net mock lists Coen Carr #60 and Collin Chandler #20 but neither is on 2+ boards' top 60). 79 active prospects.
+
+### Injuries
+- **CLEARED: Caleb Gaskins** (Miami, #51): Lower Body → healthy. Missed two Players Era games with soreness, then started vs TCU. Sources: [Yahoo Miami recap](https://sports.yahoo.com/mens-college-basketball/articles/no-17-miami-implodes-again-231152339.html), [Miami Herald](https://www.miamiherald.com/sports/college/acc/university-of-miami/article318250579.html).
+
+Sources checked: [Tankathon big board](https://www.tankathon.com/big-board); [NBADraft.net mock](https://www.nbadraft.net/nba-mock-drafts/); [The Athletic Feast Week takeaways](https://www.nytimes.com/athletic/7824267/2026/12/01/nba-draft-prospects-alijah-arenas-stojakovic-ngongba/) (paywalled; risers Boumtje Boumtje, Kusturica, Davion Thompson, Spears Jr. not yet on 2+ boards).
+
 ## 2026-12-01 — Daily update
 3 rank changes (Tankathon updated Nov 28, newly incorporated). No new boards since (ESPN Nov 5, CBS Sports Nov 23, NBA Draft Room 2.0 Nov 23, No Ceilings Nov 8, Bleacher Report Nov 17 — all unchanged). No injury changes. No withdrawals or additions. 79 active prospects (84 entries, 5 withdrawn).
 
