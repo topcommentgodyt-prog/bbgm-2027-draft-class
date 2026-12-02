@@ -317,9 +317,12 @@
     "background": "transparent",
     "hometown": "Georgetown, KY",
     "born": "2006-10-24",
-    "injury": null,
+    "injury": {
+      "type": "Concussion",
+      "gamesRemaining": 2
+    },
     "status": "active",
-    "notes": ""
+    "notes": "2026-11-21: Entered concussion protocol after taking a hit; did not play vs Wichita State (Nov 27). Returned to practice Monday Dec 1; status uncertain for Dec 2 game at Virginia (7:15 PM). Sources: https://www.yardbarker.com/college_basketball/articles/kentuckys_malachi_moreno_in_concussion_protocol_mark_pope_says/s1_17668_44615572 https://www.on3.com/teams/kentucky-wildcats/news/malachi-moreno-returned-to-practice-for-kentucky-ahead-of-virginia/"
   },
   {
     "rank": 19,

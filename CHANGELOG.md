@@ -2,6 +2,16 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-02 — Daily update
+1 new injury (Malachi Moreno, Kentucky, Concussion). No new mock draft boards, no rank changes, no withdrawals or additions. Tankathon "updated 3 days ago" (Nov 29) — rankings identical to the Nov 28 board already incorporated in the Dec 1 morning run (Mingo #26, Riethauser #47, Vaaks #43 all match). 79 active prospects (84 entries, 5 withdrawn).
+
+### Injuries
+- **NEW: Malachi Moreno** (Kentucky, C, #18): Concussion, gamesRemaining 2. Entered protocol ~Nov 21; did not play vs Wichita State (Nov 27, L 73-71). Returned to practice Monday Dec 1; status uncertain for tonight's game at Virginia (7:15 PM ESPN). Sources: [Yardbarker](https://www.yardbarker.com/college_basketball/articles/kentuckys_malachi_moreno_in_concussion_protocol_mark_pope_says/s1_17668_44615572), [On3](https://www.on3.com/teams/kentucky-wildcats/news/malachi-moreno-returned-to-practice-for-kentucky-ahead-of-virginia/), [Fox Sports](https://www.foxsports.com/college-basketball/kentucky-wildcats-vs-virginia-cavaliers-dec-02-2026-game-boxscore-265090).
+- Unchanged: Mirković (#20, Broken Foot, 3 games; Illinois next Dec 4 at UConn); Avdalas (#59, Fractured Wrist, 25 games); Khamenia (#62, Foot Injury, 23 games); McCoy Jr. (#40, Torn ACL, 82 games, out for season); Toppin (withdrawn, Torn ACL, 38 games).
+- **Note:** covers.com still shows Caleb Gaskins (Miami, #51) as "Questionable - Lower Body" (Nov 25); this entry is stale — Gaskins was confirmed cleared Dec 1 (started vs TCU). No change.
+
+Sources checked: [Tankathon big board](https://www.tankathon.com/big-board) (Nov 29, same rankings as Nov 28 already incorporated); [CBS Sports big board](https://www.cbssports.com/nba/news/2027-nba-draft-big-board-quentin-coleman-tyran-stokes-ivan-kharchenkov/) (Nov 23, no update); [ESPN top 100](https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects) (Nov 5, no update); [Bleacher Report mock](https://bleacherreport.com/articles/25534075-new-2027-nba-mock-draft-full-2-round-predictions-pro-comps) (Nov 17, no update); [FanSided mock](https://fansided.com/nba/2027-nba-mock-draft-tyran-stokes-stakes-no-1-claim-warriors-grab-steph-replacement) (Nov 20, no update); [No Ceilings V.2](https://noceilingsbasketball.com/big-boards/2027-nba-draft-big-board-2-0/) (Nov 8, no V.3); [covers.com NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 1).
+
 ## 2026-12-01 — Daily update (second check)
 1 injury cleared (Caleb Gaskins). No withdrawals, additions or further rank changes after the morning Tankathon re-blend; no new boards found (NBADraft.net mock lists Coen Carr #60 and Collin Chandler #20 but neither is on 2+ boards' top 60). 79 active prospects.
 
