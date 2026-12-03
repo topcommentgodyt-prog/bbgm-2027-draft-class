@@ -317,12 +317,9 @@
     "background": "transparent",
     "hometown": "Georgetown, KY",
     "born": "2006-10-24",
-    "injury": {
-      "type": "Concussion",
-      "gamesRemaining": 2
-    },
+    "injury": null,
     "status": "active",
-    "notes": "2026-11-21: Entered concussion protocol after taking a hit; did not play vs Wichita State (Nov 27). Returned to practice Monday Dec 1; status uncertain for Dec 2 game at Virginia (7:15 PM). Sources: https://www.yardbarker.com/college_basketball/articles/kentuckys_malachi_moreno_in_concussion_protocol_mark_pope_says/s1_17668_44615572 https://www.on3.com/teams/kentucky-wildcats/news/malachi-moreno-returned-to-practice-for-kentucky-ahead-of-virginia/"
+    "notes": "2026-11-21: Entered concussion protocol after taking a hit; did not play vs Wichita State (Nov 27). Returned to practice Monday Dec 1; status uncertain for Dec 2 game at Virginia (7:15 PM). Sources: https://www.yardbarker.com/college_basketball/articles/kentuckys_malachi_moreno_in_concussion_protocol_mark_pope_says/s1_17668_44615572 https://www.on3.com/teams/kentucky-wildcats/news/malachi-moreno-returned-to-practice-for-kentucky-ahead-of-virginia/ 2026-12-02: Returned to lineup at Virginia (SEC/ACC Challenge); 10 pts, 9 reb, 6 ast; Kentucky won 76-73 over #2 UVA. Injury cleared. Sources: https://ukathletics.com/news/2026/12/02/kentucky-virginia-postgame-notes/ https://www.si.com/college/kentucky/men-s-basketball/malachi-moreno-will-return-for-kentucky-against-virginia-on-wednesday"
   },
   {
     "rank": 19,

@@ -2,6 +2,16 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-03 — Daily update
+1 injury cleared (Malachi Moreno, Kentucky, Concussion). No new mock draft boards, no rank changes, no withdrawals or additions. Tankathon "updated 4 days ago" (Nov 29) — same board as Nov 28/29 already incorporated Dec 1. 79 active prospects (84 entries, 5 withdrawn).
+
+### Injuries
+- **CLEARED: Malachi Moreno** (Kentucky, C, #18): Concussion → healthy. Returned to lineup Dec 2 at Virginia (SEC/ACC Challenge); 10 pts, 9 reb, 6 ast; Kentucky won 76-73 over #2 UVA — a notable upset. Moreno returned after one missed game (vs Wichita State, Nov 27). Sources: [UK Athletics postgame notes](https://ukathletics.com/news/2026/12/02/kentucky-virginia-postgame-notes/), [SI](https://www.si.com/college/kentucky/men-s-basketball/malachi-moreno-will-return-for-kentucky-against-virginia-on-wednesday)
+- Unchanged: Mirković (#20, Broken Foot, 3 games; Illinois next Dec 4 at UConn); Avdalas (#59, Fractured Wrist, 25 games); Khamenia (#62, Foot Injury, 23 games); McCoy Jr. (#40, Torn ACL, 82 games, out for season); Toppin (withdrawn, Torn ACL, 38 games).
+- **Notable — not an injury change:** Milan Momcilovic (Kentucky, #36) went for 26 pts on 9-of-13 shooting with 7 threes in that same Kentucky win over #2 Virginia. No board update to trigger a rank change.
+
+Sources checked: [Tankathon big board](https://www.tankathon.com/big-board) (Nov 29, same as already incorporated); [CBS Sports big board](https://www.cbssports.com/nba/news/2027-nba-draft-big-board-quentin-coleman-tyran-stokes-ivan-kharchenkov/) (Nov 23, no update); [ESPN top 100](https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects) (Nov 5, no update); [Bleacher Report mock](https://bleacherreport.com/articles/25534075-new-2027-nba-mock-draft-full-2-round-predictions-pro-comps) (Nov 17, no update); [FanSided mock](https://fansided.com/nba/2027-nba-mock-draft-tyran-stokes-stakes-no-1-claim-warriors-grab-steph-replacement) (Nov 20, no update); [No Ceilings V.2](https://noceilingsbasketball.com/big-boards/2027-nba-draft-big-board-2-0/) (Nov 8, no V.3); [covers.com NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 2, stale Gaskins "Questionable" entry confirmed stale — Gaskins cleared Dec 1); [UK Athletics postgame](https://ukathletics.com/news/2026/12/02/kentucky-virginia-postgame-notes/) (Dec 2).
+
 ## 2026-12-02 — Daily update
 1 new injury (Malachi Moreno, Kentucky, Concussion). No new mock draft boards, no rank changes, no withdrawals or additions. Tankathon "updated 3 days ago" (Nov 29) — rankings identical to the Nov 28 board already incorporated in the Dec 1 morning run (Mingo #26, Riethauser #47, Vaaks #43 all match). 79 active prospects (84 entries, 5 withdrawn).
 
