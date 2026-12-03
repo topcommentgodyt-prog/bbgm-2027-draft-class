@@ -3,6 +3,22 @@
 Newest first. Each daily check adds an entry, even when nothing changed.
 
 ## 2026-12-03 — Daily update
+No Ceilings Big Board V.3 (published Dec 2, 2026) incorporated; 18 rank moves of 5+ spots using the same blend as the Dec 1 Tankathon update (new = (old×2 + board rank)/3). No withdrawals or additions, Moreno concussion cleared by earlier run (see below). 79 active prospects.
+
+### Rank changes (No Ceilings V.3 blend)
+- Up: Brandon McCoy Jr. #40→#32 (NC #16; still out for season, Torn ACL), Dame Sarr #37→#30, Dylan Mingo #41→#38, Caleb Gaskins #51→#43, Abdou Toure #46→#41, Na'jai Hines #63→#54, Miles Sadler #53→#48, Pryce Sandfort #50→#45, Stefan Vaaks #56→#53, Arafan Diané #75→#66, Deron Rippey Jr. #77→#69, Jordan Scott #68→#62, Flory Bidunga #66→#61.
+- Down: Hugo Yimga-Moukouri #15→#21, David Mirković #20→#23, Malachi Moreno #18→#24, Anthony Thompson #23→#36, Dash Daniels #29→#34, Miikka Muurinen #42→#50, Austin Goosby #22→#26. Other players shifted by a spot or two as a result.
+- Source: [No Ceilings V.3](https://www.noceilingsnba.com/p/2027-nba-draft-big-board-v3).
+
+### Injuries — no changes
+Moreno (Concussion, 2 games; no post-Virginia update found), Mirković (Broken Foot, 3), Avdalas (25), Khamenia (23), McCoy Jr. (82), Toppin (withdrawn, 38).
+
+### Additions — none
+Isaiah Johnson (Texas), Juni Mobley Jr. (Ohio State) and Silas Demary Jr. (UConn) appear on No Ceilings V.3 only; not yet on 2+ boards.
+
+Sources checked: [No Ceilings V.3](https://www.noceilingsnba.com/p/2027-nba-draft-big-board-v3); [CBS Sports board](https://www.cbssports.com/nba/news/2027-nba-draft-big-board-quentin-coleman-tyran-stokes-ivan-kharchenkov/) (Nov 23); [NBA Draft Room 2.0](https://nbadraftroom.com/2027-nba-draft-big-board-2-0/); [Tankathon](https://www.tankathon.com/big-board); [Covers injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 3).
+
+## 2026-12-03 — Daily update (first check)
 1 injury cleared (Malachi Moreno, Kentucky, Concussion). No new mock draft boards, no rank changes, no withdrawals or additions. Tankathon "updated 4 days ago" (Nov 29) — same board as Nov 28/29 already incorporated Dec 1. 79 active prospects (84 entries, 5 withdrawn).
 
 ### Injuries
