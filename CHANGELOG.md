@@ -5,6 +5,9 @@ Newest first. Each daily check adds an entry, even when nothing changed.
 ## 2026-12-04 — Daily update
 ESPN Dec 3, 2026 60-pick mock draft (Jeremy Woo) incorporated; 16 rank moves of 5+ spots via blend formula (new = (old×2 + ESPN rank)/3; not in top-60 mock = 65). David Mirković injury CLEARED — making season debut vs UConn today (Dec 4). No other new boards, withdrawals, or additions. 79 active prospects.
 
+### Injuries (second check)
+- **NEW: Tyran Stokes** (Kansas, #1): Bone Bruise (right knee), 2 games. Played through it since Nov 17, rested vs Northern Iowa; expected back Sunday vs Missouri. Sources: [SI](https://www.si.com/college/kansas/basketball/bill-self-admits-tyran-stokes-knee-injury-has-been-limiting-him), [KCTV5](https://www.kctv5.com/2026/11/30/ku-star-tyran-stokes-wont-play-against-northern-iowa-due-knee-soreness/).
+
 ### Rank changes (ESPN Dec 3, 2026 mock blend)
 - **Up:** Jordan Scott #62→#47 (ESPN #19), Maximo Adams #79→#66 (ESPN #38), Adonis Ratliff #59→#46 (ESPN #21), Caleb Gaskins #43→#32 (ESPN #14), JoJo Tugler #64→#57 (ESPN #35), Miles Sadler #48→#43 (ESPN #32), Brandon McCoy Jr. #32→#24 (ESPN #17; still out for season, Torn ACL).
 - **Down:** Cameron Williams #19→#34 (not in mock), Trey McKenney #27→#40 (not in mock), Davis Fogle #18→#22 (ESPN #42), Abdou Toure #41→#48 (not in mock), Christian Collins #22→#27 (ESPN #43), Cameron Houindo #46→#52 (not in mock), Daniel Jacobsen #47→#53 (not in mock), David Mirković #23→#26 (ESPN #40; also cleared), Matt Able #49→#56 (not in mock). Other players shifted by a spot or two as a result.
