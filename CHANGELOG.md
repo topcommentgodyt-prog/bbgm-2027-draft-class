@@ -2,6 +2,23 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-04 — Daily update
+ESPN Dec 3, 2026 60-pick mock draft (Jeremy Woo) incorporated; 16 rank moves of 5+ spots via blend formula (new = (old×2 + ESPN rank)/3; not in top-60 mock = 65). David Mirković injury CLEARED — making season debut vs UConn today (Dec 4). No other new boards, withdrawals, or additions. 79 active prospects.
+
+### Rank changes (ESPN Dec 3, 2026 mock blend)
+- **Up:** Jordan Scott #62→#47 (ESPN #19), Maximo Adams #79→#66 (ESPN #38), Adonis Ratliff #59→#46 (ESPN #21), Caleb Gaskins #43→#32 (ESPN #14), JoJo Tugler #64→#57 (ESPN #35), Miles Sadler #48→#43 (ESPN #32), Brandon McCoy Jr. #32→#24 (ESPN #17; still out for season, Torn ACL).
+- **Down:** Cameron Williams #19→#34 (not in mock), Trey McKenney #27→#40 (not in mock), Davis Fogle #18→#22 (ESPN #42), Abdou Toure #41→#48 (not in mock), Christian Collins #22→#27 (ESPN #43), Cameron Houindo #46→#52 (not in mock), Daniel Jacobsen #47→#53 (not in mock), David Mirković #23→#26 (ESPN #40; also cleared), Matt Able #49→#56 (not in mock). Other players shifted by a spot or two as a result.
+- Source: [ESPN 2027 NBA Mock Draft — 60 picks (Jeremy Woo, Dec 3, 2026)](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks).
+
+### Injuries
+- **CLEARED: David Mirković** (Illinois, PF, #26): Broken foot + emergency appendectomy recovery complete. Making his season debut Dec 4, 2026 vs UConn at United Center (7 PM CT). Sources: Yardbarker, wandtv.com, roundtable.io, SI, 921theticket.
+- Unchanged: Avdalas (#62, Fractured Wrist, ~25 games remaining); Khamenia (#65, Foot surgery, ~23 games remaining); McCoy Jr. (#24, Torn ACL, out for season).
+
+### Additions — none
+No new prospects appeared on 2+ boards in top-60 not already tracked.
+
+Sources checked: [ESPN Dec 3 mock](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks) (Dec 3, new); [Tankathon big board](https://www.tankathon.com/big-board) (no Dec 4 update found); [CBS Sports big board](https://www.cbssports.com/nba/news/2027-nba-draft-big-board-quentin-coleman-tyran-stokes-ivan-kharchenkov/) (Nov 23, no update); [Bleacher Report mock](https://bleacherreport.com/articles/25534075-new-2027-nba-mock-draft-full-2-round-predictions-pro-comps) (Nov 17, no update); [FanSided mock](https://fansided.com/nba/2027-nba-mock-draft-tyran-stokes-stakes-no-1-claim-warriors-grab-steph-replacement) (Nov 20, no update); [No Ceilings V.3](https://www.noceilingsnba.com/p/2027-nba-draft-big-board-v3) (Dec 2, already incorporated Dec 3); [covers.com NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 4).
+
 ## 2026-12-03 — Daily update
 No Ceilings Big Board V.3 (published Dec 2, 2026) incorporated; 18 rank moves of 5+ spots using the same blend as the Dec 1 Tankathon update (new = (old×2 + board rank)/3). No withdrawals or additions, Moreno concussion cleared by earlier run (see below). 79 active prospects.
 
