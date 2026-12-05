@@ -14,10 +14,10 @@
     "hometown": "Louisville, KY",
     "born": "2007-10-12",
     "status": "active",
-    "notes": " 2026-11-18: Left game vs UNLV at 18:39 of 2nd half with lower leg injury; walked to locker room under own power. Bill Self: \"It's a lower leg deal. He lost strength in his leg. That's why he sat down. It didn't look bad to me.\" MRI scheduled post-game; severity unclear. Kansas next plays Nov 23 vs Denver. Sources: https://www.cbssports.com/college-basketball/news/kansas-tyran-stokes-projected-no-1-nba-draft-pick-leg-injury-mri/ https://sports.yahoo.com/articles/tyran-stokes-exits-kansas-basketball-053740791.html 2026-11-19: MRI confirmed bone bruise, no structural damage (per Jeff Goodman). Stokes sat out Kansas vs WVU (Nov 18; Kansas won 86-82). Day-to-day for next game. Sources: https://www.si.com/college/kansas/basketball/tyran-stokes-update-kansas-freshman-avoids-major-injury https://basketball.realgm.com/wiretap/288179/Tyran-Stokes-Day-To-Day-With-Bone-Bruise https://www.espn.com/mens-college-basketball/story/_/id/50524441/kansas-says-tyran-stokes-game-call-vs-west-virginia 2026-11-20: Played vs Houston (Players Era championship, Nov 19); 31 min, 22 pts, 11 reb (double-double). Injury cleared. Source: https://www.cbssports.com/college-basketball/gametracker/live/NCAAB_20261119_HOU@KANSAS/",
+    "notes": " 2026-11-18: Left game vs UNLV at 18:39 of 2nd half with lower leg injury; walked to locker room under own power. Bill Self: \"It's a lower leg deal. He lost strength in his leg. That's why he sat down. It didn't look bad to me.\" MRI scheduled post-game; severity unclear. Kansas next plays Nov 23 vs Denver. Sources: https://www.cbssports.com/college-basketball/news/kansas-tyran-stokes-projected-no-1-nba-draft-pick-leg-injury-mri/ https://sports.yahoo.com/articles/tyran-stokes-exits-kansas-basketball-053740791.html 2026-11-19: MRI confirmed bone bruise, no structural damage (per Jeff Goodman). Stokes sat out Kansas vs WVU (Nov 18; Kansas won 86-82). Day-to-day for next game. Sources: https://www.si.com/college/kansas/basketball/tyran-stokes-update-kansas-freshman-avoids-major-injury https://basketball.realgm.com/wiretap/288179/Tyran-Stokes-Day-To-Day-With-Bone-Bruise https://www.espn.com/mens-college-basketball/story/_/id/50524441/kansas-says-tyran-stokes-game-call-vs-west-virginia 2026-11-20: Played vs Houston (Players Era championship, Nov 19); 31 min, 22 pts, 11 reb (double-double). Injury cleared. Source: https://www.cbssports.com/college-basketball/gametracker/live/NCAAB_20261119_HOU@KANSAS/\n[2026-12-05] Bone bruise: expected back Sun Dec 6 vs Missouri; gamesRemaining 2->1. https://sports.yahoo.com/mens-college-basketball/articles/kansas-basketball-tyran-stokes-play-040914533.html",
     "injury": {
       "type": "Bone Bruise",
-      "gamesRemaining": 2
+      "gamesRemaining": 1
     }
   },
   {
@@ -89,7 +89,8 @@
     "hometown": "Washington, DC",
     "born": "2007-09-11",
     "status": "active",
-    "notes": "2026-11-27: wrist injury cleared; started and played full Thanksgiving game Nov 26 vs No. 11 Michigan State, career-high 25 pts, 11 reb, 5 stl (Arkansas win). Previously: wrist inflammation, missed Nov 21 game vs Mississippi Valley State."
+    "notes": "2026-11-27: wrist injury cleared; started and played full Thanksgiving game Nov 26 vs No. 11 Michigan State, career-high 25 pts, 11 reb, 5 stl (Arkansas win). Previously: wrist inflammation, missed Nov 21 game vs Mississippi Valley State.",
+    "injury": null
   },
   {
     "rank": 6,
@@ -517,13 +518,13 @@
     "team": "UConn",
     "international": false,
     "tags": "handler passer scorer iq",
-    "image": "69-silas-demary-jr.png",
+    "image": "29-silas-demary-jr.png",
     "background": "transparent",
     "hometown": "Raleigh, NC",
     "born": "2004-06-29",
     "injury": null,
     "status": "active",
-    "notes": "Added 2026-12-05: in top 60 of 2+ current boards (No Ceilings V.3 + FanSided Dec 4). Big East preseason Player of the Year; 14.9 ppg, 4.0 rpg, 6.1 apg. Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5054083/silas-demary-jr",
+    "notes": "Added 2026-12-05: in top 60 of 2+ current boards (No Ceilings V.3 + FanSided Dec 4). Big East preseason Player of the Year; 14.9 ppg, 4.0 rpg, 6.1 apg. Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5054083/silas-demary-jr\n[2026-12-05] Headshot added: ESPN transparent college headshot (the earlier Dec 5 run could not download it).",
     "rank": 29
   },
   {
@@ -553,13 +554,13 @@
     "team": "Texas",
     "international": false,
     "tags": "scorer handler athlete",
-    "image": "70-isaiah-johnson.png",
+    "image": "31-isaiah-johnson.png",
     "background": "transparent",
     "hometown": "Los Angeles, CA",
     "born": "2006-05-25",
     "injury": null,
     "status": "active",
-    "notes": "Added 2026-12-05: in top 60 of 2+ current boards (No Ceilings V.3 + FanSided Dec 4). Transferred from Colorado (16.9 ppg); 15.7 ppg, 2.8 rpg, 3.2 apg at Texas. Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5254159/isaiah-johnson",
+    "notes": "Added 2026-12-05: in top 60 of 2+ current boards (No Ceilings V.3 + FanSided Dec 4). Transferred from Colorado (16.9 ppg); 15.7 ppg, 2.8 rpg, 3.2 apg at Texas. Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5254159/isaiah-johnson\n[2026-12-05] Headshot added: ESPN transparent college headshot (the earlier Dec 5 run could not download it).",
     "rank": 31
   },
   {
@@ -744,7 +745,25 @@
     "notes": ""
   },
   {
-    "rank": 42,
+    "name": "Brady Koehler",
+    "pos": "PF",
+    "hgt_in": 82,
+    "weight": 220,
+    "age_nov2026": 20.2,
+    "team": "Notre Dame",
+    "international": false,
+    "tags": "shooter passer iq",
+    "image": "42-brady-koehler.png",
+    "background": "transparent",
+    "hometown": "Fishers, IN",
+    "born": "2006-08-28",
+    "injury": null,
+    "status": "active",
+    "notes": "[2026-12-05] Added. 6-10 So. stretch forward (ESPN id 5312256). ESPN 60-pick mock #34 (Dec 3), FanSided top 100 #50 (Dec 4); slotted at the average of the two. Birth date per RealGM. Sources: https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december https://fightingirish.com/roster/brady-koehler/",
+    "rank": 42
+  },
+  {
+    "rank": 43,
     "name": "Na'jai Hines",
     "pos": "C",
     "hgt_in": 83,
@@ -762,7 +781,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5292602"
   },
   {
-    "rank": 43,
+    "rank": 44,
     "name": "Daniel Jacobsen",
     "pos": "C",
     "hgt_in": 88,
@@ -780,7 +799,7 @@
     "notes": ""
   },
   {
-    "rank": 44,
+    "rank": 45,
     "name": "Christian Collins",
     "pos": "PF",
     "hgt_in": 81,
@@ -798,7 +817,7 @@
     "notes": "2026-11-12: Has not debuted for USC; out since the summer with a foot injury (InsideUSC Oct 5; Heavy Nov 9; No Ceilings mock V.2 Nov 11). No timeline; 10 games is a placeholder. https://x.com/InsideUSC/status/2107193922535731617 Nov 16 2026: made his collegiate debut Nov 15 vs Arkansas-Pine Bluff (12 min, 2 pts, 2 ast) after missing the first games with an undisclosed (reportedly foot) injury; injury cleared."
   },
   {
-    "rank": 45,
+    "rank": 46,
     "name": "Rueben Chinyelu",
     "pos": "C",
     "hgt_in": 82,
@@ -816,7 +835,7 @@
     "notes": ""
   },
   {
-    "rank": 46,
+    "rank": 47,
     "name": "Maximo Adams",
     "pos": "SF",
     "hgt_in": 79,
@@ -834,7 +853,25 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5144522"
   },
   {
-    "rank": 47,
+    "name": "Toni Bryant",
+    "pos": "PF",
+    "hgt_in": 82,
+    "weight": 215,
+    "age_nov2026": 19.4,
+    "team": "Missouri",
+    "international": false,
+    "tags": "athlete defender rimprot rebounder",
+    "image": "48-toni-bryant.png",
+    "background": "transparent",
+    "hometown": "Tampa, FL",
+    "born": null,
+    "injury": null,
+    "status": "active",
+    "notes": "[2026-12-05] Added. 6-10 Fr. forward, five-star McDonald's All-American (ESPN id 5144572). ESPN 60-pick mock #47 (Dec 3), FanSided top 100 #49 (Dec 4); slotted at the average of the two. Birth date not found; age estimated from his 2026 HS class. Sources: https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december https://mutigers.com/sports/mens-basketball/roster/player/toni-bryant",
+    "rank": 48
+  },
+  {
+    "rank": 49,
     "name": "Sayon Keita",
     "pos": "C",
     "hgt_in": 84,
@@ -852,7 +889,7 @@
     "notes": ""
   },
   {
-    "rank": 48,
+    "rank": 50,
     "name": "Alex Condon",
     "pos": "C",
     "hgt_in": 84,
@@ -870,7 +907,7 @@
     "notes": ""
   },
   {
-    "rank": 49,
+    "rank": 51,
     "name": "Abdou Toure",
     "pos": "SG",
     "hgt_in": 77,
@@ -888,7 +925,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5222135"
   },
   {
-    "rank": 50,
+    "rank": 52,
     "name": "Cheickh Niang",
     "pos": "SG",
     "hgt_in": 77,
@@ -906,7 +943,7 @@
     "notes": "Added 2026-11-05: ESPN big board 46 (Nov 5), B/R mock 33 (Nov 3). Bio/headshot: EuroCup (api-live.euroleague.net person 013756). Younger brother of Saliou Niang."
   },
   {
-    "rank": 51,
+    "rank": 53,
     "name": "Dash Daniels",
     "pos": "SG",
     "hgt_in": 78,
@@ -924,7 +961,7 @@
     "notes": ""
   },
   {
-    "rank": 52,
+    "rank": 54,
     "name": "Matt Able",
     "pos": "SG",
     "hgt_in": 77,
@@ -942,7 +979,7 @@
     "notes": ""
   },
   {
-    "rank": 53,
+    "rank": 55,
     "name": "Anthony Thompson",
     "pos": "SF",
     "hgt_in": 81,
@@ -960,7 +997,7 @@
     "notes": ""
   },
   {
-    "rank": 54,
+    "rank": 56,
     "name": "JJ Andrews",
     "pos": "SF",
     "hgt_in": 78,
@@ -978,7 +1015,7 @@
     "notes": ""
   },
   {
-    "rank": 55,
+    "rank": 57,
     "name": "Flory Bidunga",
     "pos": "C",
     "hgt_in": 81,
@@ -996,7 +1033,7 @@
     "notes": ""
   },
   {
-    "rank": 56,
+    "rank": 58,
     "name": "Trey McKenney",
     "pos": "SG",
     "hgt_in": 76,
@@ -1014,7 +1051,7 @@
     "notes": ""
   },
   {
-    "rank": 57,
+    "rank": 59,
     "name": "JoJo Tugler",
     "pos": "PF",
     "hgt_in": 80,
@@ -1032,7 +1069,7 @@
     "notes": ""
   },
   {
-    "rank": 58,
+    "rank": 60,
     "name": "Paul McNeil Jr.",
     "pos": "SG",
     "hgt_in": 77,
@@ -1050,7 +1087,7 @@
     "notes": ""
   },
   {
-    "rank": 59,
+    "rank": 61,
     "name": "Arafan Diané",
     "pos": "C",
     "hgt_in": 84,
@@ -1069,7 +1106,7 @@
     "crop": "square"
   },
   {
-    "rank": 60,
+    "rank": 62,
     "name": "Milan Momcilovic",
     "pos": "PF",
     "hgt_in": 81,
@@ -1087,7 +1124,7 @@
     "notes": ""
   },
   {
-    "rank": 61,
+    "rank": 63,
     "name": "Kayden Mingo",
     "pos": "PG",
     "hgt_in": 75,
@@ -1105,7 +1142,7 @@
     "notes": "2026-11-17: Added. 6-3 So. guard, Penn State transfer (13.7 pts, 4.3 ast, 2.1 stl as a Fr.), older brother of Dylan Mingo (ESPN id 5144108). B/R 2-round mock #38 (Nov 17), No Ceilings mock V.2 2nd round (Nov 11). Birth date not found; age estimated from his 2025 HS class. Sources: B/R, No Ceilings, baylorbears.com roster."
   },
   {
-    "rank": 62,
+    "rank": 64,
     "name": "Miikka Muurinen",
     "pos": "PF",
     "hgt_in": 83,
@@ -1123,7 +1160,7 @@
     "notes": ""
   },
   {
-    "rank": 63,
+    "rank": 65,
     "name": "Baba Oladotun",
     "pos": "SF",
     "hgt_in": 82,
@@ -1141,7 +1178,7 @@
     "notes": "2026-11-26: ESPN now serves a real transparent Maryland headshot for id 5210434; replaced the 247Sports portrait (07-baba-oladotun-247.jpeg)."
   },
   {
-    "rank": 64,
+    "rank": 66,
     "name": "Johann Grünloh",
     "pos": "C",
     "hgt_in": 84,
@@ -1159,7 +1196,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5311844"
   },
   {
-    "rank": 65,
+    "rank": 67,
     "name": "Cameron Houindo",
     "pos": "PF",
     "hgt_in": 81,
@@ -1177,7 +1214,7 @@
     "notes": ""
   },
   {
-    "rank": 66,
+    "rank": 68,
     "name": "Miles Byrd",
     "pos": "SG",
     "hgt_in": 78,
@@ -1195,7 +1232,7 @@
     "notes": ""
   },
   {
-    "rank": 67,
+    "rank": 69,
     "name": "Stefan Vaaks",
     "pos": "SG",
     "hgt_in": 79,
@@ -1213,7 +1250,7 @@
     "notes": ""
   },
   {
-    "rank": 68,
+    "rank": 70,
     "name": "Juke Harris",
     "pos": "SG",
     "hgt_in": 79,
@@ -1231,7 +1268,7 @@
     "notes": ""
   },
   {
-    "rank": 69,
+    "rank": 71,
     "name": "Moustapha Thiam",
     "pos": "C",
     "hgt_in": 86,
@@ -1249,7 +1286,7 @@
     "notes": ""
   },
   {
-    "rank": 70,
+    "rank": 72,
     "name": "Amare Bynum",
     "pos": "PF",
     "hgt_in": 80,
@@ -1267,7 +1304,7 @@
     "notes": "Added 2026-11-05: ESPN big board 49 (Nov 5), B/R mock 35 (Nov 3). Sophomore. Birth date not found; age from ESPN (19.8). Bio: https://ohiostatebuckeyes.com/sports/basketball/roster/bynum-amare/12380 Headshot: ESPN id 5196946"
   },
   {
-    "rank": 71,
+    "rank": 73,
     "name": "Zvonimir Ivisic",
     "pos": "C",
     "hgt_in": 86,
@@ -1285,7 +1322,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5174665"
   },
   {
-    "rank": 72,
+    "rank": 74,
     "name": "Neoklis Avdalas",
     "pos": "SF",
     "hgt_in": 81,
@@ -1300,13 +1337,13 @@
     "born": "2006-02-04",
     "injury": {
       "type": "Fractured Wrist",
-      "gamesRemaining": 23
+      "gamesRemaining": 20
     },
     "status": "active",
-    "notes": "2026-11-13: Left UNC vs Georgia game after falling on drive to basket; sustained fractured left wrist. Expected out \"close to two months\" per multiple reports (The Field of 68, Inside Carolina). Out through approximately mid-January 2027. Sources: https://clutchpoints.com/ncaa-basketball/north-carolina-basketball-news-tough-neo-avdalas-injury-update (Bhatnagar, Nov 17) https://www.si.com/college/unc/tar-heels-what-neo-avdalas-injury-means-moving-forward"
+    "notes": "2026-11-13: Left UNC vs Georgia game after falling on drive to basket; sustained fractured left wrist. Expected out \"close to two months\" per multiple reports (The Field of 68, Inside Carolina). Out through approximately mid-January 2027. Sources: https://clutchpoints.com/ncaa-basketball/north-carolina-basketball-news-tough-neo-avdalas-injury-update (Bhatnagar, Nov 17) https://www.si.com/college/unc/tar-heels-what-neo-avdalas-injury-means-moving-forward\n[2026-12-05] gamesRemaining 23->20: \"close to two months\" from Nov 13 puts his return around mid-January, about 40 days out. Covers still lists out. https://www.covers.com/sport/basketball/ncaab/injuries"
   },
   {
-    "rank": 73,
+    "rank": 75,
     "name": "Klark Riethauser",
     "pos": "SF",
     "hgt_in": 80,
@@ -1324,7 +1361,7 @@
     "notes": "2026-11-04 WITHDRAWN: dropped off the board, absent from 4+ of 5 current top-60 boards (ESPN, No Ceilings, B/R, FanSided, CBS). 2026-11-12 REACTIVATED: back in the top 60 of two current mocks (No Ceilings mock V.2 #42, NBA Draft Room 2nd round #48, both Nov 11). https://www.noceilingsnba.com/p/2027-nba-mock-draft-v2 https://nbadraftroom.com/2027-2nd-round/"
   },
   {
-    "rank": 74,
+    "rank": 76,
     "name": "Nikolas Khamenia",
     "pos": "SF",
     "hgt_in": 80,
@@ -1339,13 +1376,13 @@
     "born": null,
     "injury": {
       "type": "Foot Injury",
-      "gamesRemaining": 22
+      "gamesRemaining": 19
     },
     "status": "active",
-    "notes": "2026-11-07 REINSTATED: back on ESPN top 60 (rank 50, Nov 5) and No Ceilings V.2 (rank 58, Nov 4). Consensus rank 57. Nov 9 2026: non-contact foot injury vs Wagner, in a walking boot pending MRI/X-ray; Hurley gave no timeline (ESPN, ClutchPoints). gamesRemaining is a placeholder estimate until diagnosis. Nov 13 second check: gamesRemaining set to 30 (6-8 weeks is only the re-evaluation date: 42-56 days, about 21-28 games, plus ramp-up; Hurley expects a return during Big East play). 2026-11-26: no new timeline; re-evaluation window (6-8 weeks from Nov 12 surgery) now ~4-6 weeks away, gamesRemaining 30→23 for elapsed time."
+    "notes": "2026-11-07 REINSTATED: back on ESPN top 60 (rank 50, Nov 5) and No Ceilings V.2 (rank 58, Nov 4). Consensus rank 57. Nov 9 2026: non-contact foot injury vs Wagner, in a walking boot pending MRI/X-ray; Hurley gave no timeline (ESPN, ClutchPoints). gamesRemaining is a placeholder estimate until diagnosis. Nov 13 second check: gamesRemaining set to 30 (6-8 weeks is only the re-evaluation date: 42-56 days, about 21-28 games, plus ramp-up; Hurley expects a return during Big East play). 2026-11-26: no new timeline; re-evaluation window (6-8 weeks from Nov 12 surgery) now ~4-6 weeks away, gamesRemaining 30→23 for elapsed time.\n[2026-12-05] gamesRemaining 22->19: re-evaluation 6-8 weeks from Nov 12 surgery (Dec 24-Jan 7) plus ramp-up, about 5 weeks out. Covers still lists out. https://www.covers.com/sport/basketball/ncaab/injuries"
   },
   {
-    "rank": 75,
+    "rank": 77,
     "name": "Jaxon Richardson",
     "pos": "SF",
     "hgt_in": 78,
@@ -1363,7 +1400,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5144554 Birth date not found; age estimated (2026 HS class)."
   },
   {
-    "rank": 76,
+    "rank": 78,
     "name": "Deron Rippey Jr.",
     "pos": "PG",
     "hgt_in": 75,
@@ -1381,7 +1418,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5144476"
   },
   {
-    "rank": 77,
+    "rank": 79,
     "name": "John Blackwell",
     "pos": "SG",
     "hgt_in": 77,
@@ -1399,7 +1436,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5103630"
   },
   {
-    "rank": 78,
+    "rank": 80,
     "name": "Kanon Catchings",
     "pos": "SF",
     "hgt_in": 81,
@@ -1417,7 +1454,7 @@
     "notes": "2026-11-14: Added. BYU→Georgia transfer Jr. NBADraft.net #9 (Nov 13-14, verbatim), NBA Draft Room #58. 6-9 SF, Brownsburg HS / Overtime Elite. Sources: NBADraft.net 2.1, georgiadogs.com roster."
   },
   {
-    "rank": 79,
+    "rank": 81,
     "name": "Massamba Diop",
     "pos": "C",
     "hgt_in": 85,
@@ -1435,7 +1472,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5311903"
   },
   {
-    "rank": 80,
+    "rank": 82,
     "name": "Jacob Cofie",
     "pos": "PF",
     "hgt_in": 82,
@@ -1453,7 +1490,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/4873219"
   },
   {
-    "rank": 81,
+    "rank": 83,
     "name": "Bryson Howard",
     "pos": "SG",
     "hgt_in": 76,
@@ -1471,7 +1508,7 @@
     "notes": "Added 2026-11-04: in the top 60 of 2+ current boards (ESPN/No Ceilings/B/R/FanSided/CBS). Bio/headshot: https://www.espn.com/mens-college-basketball/player/_/id/5287512"
   },
   {
-    "rank": 82,
+    "rank": 84,
     "name": "JT Toppin",
     "pos": "PF",
     "hgt_in": 81,
@@ -1492,7 +1529,7 @@
     "notes": "2026-11-04: Still rehabbing a torn ACL (Feb 2026), not practicing; expected back in Big 12 play, likely Jan-Feb 2027. https://www.hoopshq.com/players/injury-watch-college-basketball 2026-11-04 WITHDRAWN: dropped off the board, absent from 4+ of 5 current top-60 boards (ESPN, No Ceilings, B/R, FanSided, CBS)."
   },
   {
-    "rank": 83,
+    "rank": 85,
     "name": "Cayden Boozer",
     "pos": "PG",
     "hgt_in": 76,
@@ -1510,7 +1547,7 @@
     "notes": "2026-11-04 WITHDRAWN: dropped off the board, absent from 4+ of 5 current top-60 boards (ESPN, No Ceilings, B/R, FanSided, CBS)."
   },
   {
-    "rank": 84,
+    "rank": 86,
     "name": "Elliot Cadeau",
     "pos": "PG",
     "hgt_in": 73,
@@ -1528,7 +1565,7 @@
     "notes": "2026-11-04 WITHDRAWN: dropped off the board, absent from 4+ of 5 current top-60 boards (ESPN, No Ceilings, B/R, FanSided, CBS)."
   },
   {
-    "rank": 85,
+    "rank": 87,
     "name": "Tomislav Ivisic",
     "pos": "C",
     "hgt_in": 85,
@@ -1546,7 +1583,7 @@
     "notes": "2026-11-04 WITHDRAWN: dropped off the board, absent from 4+ of 5 current top-60 boards (ESPN, No Ceilings, B/R, FanSided, CBS). Boards list his twin Zvonimir (added) rather than Tomislav."
   },
   {
-    "rank": 86,
+    "rank": 88,
     "name": "Solo Ball",
     "pos": "SG",
     "hgt_in": 76,

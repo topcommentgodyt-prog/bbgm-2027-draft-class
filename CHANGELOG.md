@@ -2,6 +2,28 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-05 — Daily update (second check)
+2 more prospects added, headshots for the 2 added earlier today, 3 injury timelines updated. The FanSided blend from the first check is unchanged. No withdrawals. 83 active prospects (88 entries, 5 withdrawn).
+
+### Added
+- **#42 Brady Koehler** (Notre Dame, PF, 6-10): ESPN Dec 3 mock #34 and FanSided Dec 4 top 100 #50, so he is now on 2 boards' top 60. Slotted at the average of the two. [ESPN](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks), [FanSided](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december).
+- **#48 Toni Bryant** (Missouri, PF, 6-10): ESPN Dec 3 mock #47 and FanSided Dec 4 #49. Birth date not found, so his age is estimated from his high school class. [ESPN](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks), [FanSided](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december).
+- Players from Koehler's slot down shift by one or two spots.
+
+### Injuries
+- **Updated: Tyran Stokes** (Kansas, #1): Bone Bruise, 2→1 game; expected back Sunday vs Missouri. [Yahoo](https://sports.yahoo.com/mens-college-basketball/articles/kansas-basketball-tyran-stokes-play-040914533.html).
+- **Updated: Nikolas Khamenia** (UConn): Foot, 22→19 games. His re-evaluation is 6-8 weeks after the Nov 12 surgery, plus ramp-up time. [Covers](https://www.covers.com/sport/basketball/ncaab/injuries).
+- **Updated: Neoklis Avdalas** (North Carolina): Fractured Wrist, 23→20 games. "Close to two months" from Nov 13 puts his return around mid-January. [Covers](https://www.covers.com/sport/basketball/ncaab/injuries).
+- Checked: Isaiah Johnson's Nov 22 glute strain was precautionary; he has played every Texas game since, so no injury.
+
+### Other fixes
+- **Headshots added for Silas Demary Jr. and Isaiah Johnson.** The first check couldn't download them, so the build had a MISSING IMAGES line. Both now use their ESPN transparent headshots.
+- Jordan Smith Jr. was missing the `injury` field; set it to null.
+- Source correction for the entry below: the FanSided board is [2027 NBA Draft Big Board: Top 100 prospects in early December](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december) (Dec 4). The link below points to FanSided's older Nov 20 mock, and a few of the FanSided ranks quoted there are off (for example Demary is #32 and Johnson #35; Ekezie #61, Keita #73 and Condon #74 are in the top 100).
+- Note: Covers lists Solo Ball (withdrawn, medical redshirt) as "questionable - leg" on Dec 3, which may mean he is playing. He isn't on any current top-60 board, so he stays withdrawn.
+
+Sources checked: [FanSided top 100](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december) (Dec 4); [No Ceilings V.3](https://www.noceilingsnba.com/p/2027-nba-draft-big-board-v3) (Dec 2); [ESPN Dec 3 mock](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks); [CBS Sports board](https://www.cbssports.com/nba/news/2027-nba-draft-big-board-quentin-coleman-tyran-stokes-ivan-kharchenkov/) (Nov 23, no update); [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 5); ESPN team rosters and game logs.
+
 ## 2026-12-05 — Daily update
 FanSided December 4, 2026 big board (100 players, ranked) incorporated; 45 significant rank changes (≥5 spots) via blend formula (new = (old×2 + FS rank)/3; not in top-100 = 105; ranked 61-100 = 65 for top-60 comparison). Two new prospects added who appeared on 2+ boards in top-60 (No Ceilings V.3 + FanSided Dec 4). Three injury updates. 81 active prospects (86 total, 5 withdrawn).
 
