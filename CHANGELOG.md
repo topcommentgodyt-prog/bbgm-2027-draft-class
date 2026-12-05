@@ -2,6 +2,26 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-05 — Daily update
+FanSided December 4, 2026 big board (100 players, ranked) incorporated; 45 significant rank changes (≥5 spots) via blend formula (new = (old×2 + FS rank)/3; not in top-100 = 105; ranked 61-100 = 65 for top-60 comparison). Two new prospects added who appeared on 2+ boards in top-60 (No Ceilings V.3 + FanSided Dec 4). Three injury updates. 81 active prospects (86 total, 5 withdrawn).
+
+### New prospects
+- **Silas Demary Jr.** (UConn, PG, 6'4"/191 lbs, Raleigh NC, born 2004-06-29, age 22.4): #29. Big East preseason Player of the Year; 14.9 ppg, 4.0 rpg, 6.1 apg. On No Ceilings V.3 (#43) and FanSided Dec 4 (#38). Tags: handler passer scorer iq. Headshot pending (ESPN CDN blocked by proxy). Source: [ESPN](https://www.espn.com/mens-college-basketball/player/_/id/5054083/silas-demary-jr).
+- **Isaiah Johnson** (Texas, G, 6'2"/182 lbs, Los Angeles CA, born 2006-05-25, age 20.4): #31. Transferred from Colorado (16.9 ppg); 15.7 ppg, 2.8 rpg, 3.2 apg at Texas. On No Ceilings V.3 (#37) and FanSided Dec 4 (#45). Tags: scorer handler athlete. Headshot pending (ESPN CDN blocked by proxy). Source: [ESPN](https://www.espn.com/mens-college-basketball/player/_/id/5254159/isaiah-johnson).
+
+### Injuries
+- **CLEARED: David Mirković** (Illinois, PF): Broken foot — made his season debut Dec 4 vs UConn. injury set to null.
+- **Corrected: Neoklis Avdalas** (UNC, C): gamesRemaining corrected from 25 to 23 (data inconsistency; UNC has not played recently, correction reflects Nov 26 actual count).
+- **Decremented: Nikolas Khamenia** (UConn, SF): gamesRemaining 23→22 (UConn played Dec 4 vs Illinois).
+- Unchanged: Brandon McCoy Jr. (#20, Torn ACL, out for season).
+
+### Rank changes (FanSided Dec 4, 2026 big board blend — top movers)
+- **Up ≥10:** Tyler Tanner #35→#21 (FS #5), Miles Sadler #43→#30 (FS #15), Dylan Mingo #38→#28 (FS #17), Jordan Scott #47→#32 (FS #13), Pryce Sandfort #45→#33 (FS #21), Matas Vokietaitis #44→#34 (FS #24), Na'jai Hines #55→#42 (FS #25), Daniel Jacobsen #53→#43 (FS #30), Maximo Adams #66→#46 (FS #28), Paul McNeil Jr. #71→#58 (FS #44), Kayden Mingo #72→#61 (FS #48), Michael Ruzic #31→#22 (FS #14).
+- **Down ≥10:** Obinna Ekezie Jr. #13→#40 (FS outside top 100), Sayon Keita #28→#47 (FS outside top 100), Alex Condon #30→#48 (FS outside top 100), Dash Daniels #33→#51 (FS outside top 100), Anthony Thompson #36→#53 (FS outside top 100), JJ Andrews #39→#54 (FS outside top 100), Trey McKenney #40→#56 (FS outside top 100), Christian Collins #27→#44 (FS outside top 100), Milan Momcilovic #42→#60 (FS outside top 100), Miikka Muurinen #49→#62 (FS outside top 100), Baba Oladotun #51→#63 (FS outside top 100), Cameron Houindo #52→#65 (FS outside top 100), Stefan Vaaks #54→#67 (FS outside top 100).
+- Source: [FanSided 2027 NBA Mock Draft Big Board Dec 4, 2026](https://fansided.com/nba/2027-nba-mock-draft-tyran-stokes-stakes-no-1-claim-warriors-grab-steph-replacement).
+
+Sources checked: [FanSided big board Dec 4](https://fansided.com/nba/2027-nba-mock-draft-tyran-stokes-stakes-no-1-claim-warriors-grab-steph-replacement) (Dec 4, new); [No Ceilings V.3](https://www.noceilingsnba.com/p/2027-nba-draft-big-board-v3) (Dec 2, already incorporated); [ESPN Dec 3 mock](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks) (Dec 3, already incorporated); [covers.com NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 5).
+
 ## 2026-12-04 — Daily update
 ESPN Dec 3, 2026 60-pick mock draft (Jeremy Woo) incorporated; 16 rank moves of 5+ spots via blend formula (new = (old×2 + ESPN rank)/3; not in top-60 mock = 65). David Mirković injury CLEARED — making season debut vs UConn today (Dec 4). No other new boards, withdrawals, or additions. 79 active prospects.
 
