@@ -2,6 +2,24 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-06 — Daily update
+No new draft boards published since yesterday's second check. Two injury updates (Stokes cleared, McCoy Jr. decremented). No rank changes, no additions, no withdrawals. 83 active prospects (88 entries, 5 withdrawn).
+
+### Injuries
+- **CLEARED: Tyran Stokes** (Kansas, #1): Bone Bruise — expected return was today (Dec 6, Sun) vs Missouri; Yahoo and Covers (Probable - Ankle) confirmed he was set to play. injury set to null. Source: [Yahoo](https://sports.yahoo.com/mens-college-basketball/articles/kansas-basketball-tyran-stokes-play-040914533.html), [Covers](https://www.covers.com/sport/basketball/ncaab/injuries).
+- **Decremented: Brandon McCoy Jr.** (Michigan, #20): Torn ACL, 82→81 games. Michigan beat Louisville 91-74 on Dec 5. Source: CBS Sports scoreboard (Dec 5 results).
+- Unchanged: Neoklis Avdalas (North Carolina, #74, Fractured Wrist, 20 games); Nikolas Khamenia (UConn, #76, Foot Injury, 19 games); JT Toppin (withdrawn, Torn ACL, 38 games).
+
+### Boards checked — no updates
+- Tankathon big board: blocked (PROVENANCE_REQUIRED) — inaccessible from automated environment.
+- Bleacher Report (Nov 17 2-round mock, article 25534075): no update since Nov 17.
+- CBS Sports big board (Nov 23): no update.
+- FanSided Dec 4 big board: already incorporated Dec 5.
+- No Ceilings V.3 (Dec 2): already incorporated Dec 5.
+- ESPN Dec 3 mock: already incorporated Dec 4.
+
+Sources checked: [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 6); [Yahoo Sports](https://sports.yahoo.com/mens-college-basketball/articles/kansas-basketball-tyran-stokes-play-040914533.html) (Stokes return); CBS Sports scoreboard (Dec 5 game results, Michigan 91 Louisville 74).
+
 ## 2026-12-05 — Daily update (second check)
 2 more prospects added, headshots for the 2 added earlier today, 3 injury timelines updated. The FanSided blend from the first check is unchanged. No withdrawals. 83 active prospects (88 entries, 5 withdrawn).
 
