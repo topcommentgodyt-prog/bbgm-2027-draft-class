@@ -2,6 +2,14 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-06 — Daily update (second check)
+No changes. No new boards or mocks since this morning's check, and no injury status changes (no games have been played since). 83 active prospects (88 entries, 5 withdrawn).
+
+- Tyran Stokes stays cleared: Bill Self expects him to play today vs Missouri (4 p.m. CT). [On3](https://www.on3.com/sites/jayhawk-slant/news/bill-self-expects-tyran-stokes-to-return-for-missouri-game/).
+- Injuries unchanged: McCoy Jr. (Torn ACL, 81), Avdalas (Fractured Wrist, 20), Khamenia (Foot Injury, 19), Toppin (withdrawn, Torn ACL, 38).
+
+Sources checked: [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 6); [ESPN Dec 3 mock](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks) (already incorporated); [FanSided Dec 4 top 100](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december) (already incorporated); [CBS Sports board](https://www.cbssports.com/nba/news/2027-nba-draft-big-board-quentin-coleman-tyran-stokes-ivan-kharchenkov/) (Nov 23, no update); [NBA Draft Room 2.0](https://nbadraftroom.com/2027-nba-draft-big-board-2-0/) (no update); [Hoops HQ mock](https://www.hoopshq.com/nba-draft/hoops-hq-2027-nba-mock); [UConn–Illinois injury coverage](https://sports.yahoo.com/mens-college-basketball/articles/uconn-mens-basketball-facing-depth-090207972.html).
+
 ## 2026-12-06 — Daily update
 No new draft boards published since yesterday's second check. Two injury updates (Stokes cleared, McCoy Jr. decremented). No rank changes, no additions, no withdrawals. 83 active prospects (88 entries, 5 withdrawn).
 
