@@ -2,6 +2,15 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-07 — Daily update
+One injury update (Avdalas decremented). No new draft boards, no rank changes, no additions, no withdrawals. 83 active prospects (88 entries, 5 withdrawn).
+
+### Injuries
+- **Decremented: Neoklis Avdalas** (North Carolina, #74): Fractured Wrist, 20→19 games. UNC beat Butler on Dec 6. Still listed out on Covers.
+- Unchanged: Brandon McCoy Jr. (Michigan, #20, Torn ACL, 81 games); Nikolas Khamenia (UConn, #76, Foot Injury, 19 games); JT Toppin (withdrawn, Torn ACL, 38 games).
+
+Sources checked: [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 7); [ESPN Dec 3 mock](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks) (already incorporated); [FanSided Dec 4 top 100](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december) (already incorporated); [CBS Sports board](https://www.cbssports.com/nba/news/2027-nba-draft-big-board-quentin-coleman-tyran-stokes-ivan-kharchenkov/) (Nov 23, no update); [No Ceilings V.3](https://noceilingsbasketball.com/2026/12/02/2027-nba-mock-draft-3-0/) (Dec 2, already incorporated). Tankathon blocked.
+
 ## 2026-12-06 — Daily update (second check)
 No changes. No new boards or mocks since this morning's check, and no injury status changes (no games have been played since). 83 active prospects (88 entries, 5 withdrawn).
 
