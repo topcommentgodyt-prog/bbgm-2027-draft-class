@@ -2,6 +2,15 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-07 — Daily update (second check)
+No changes. No new boards or mocks since this morning's check, and no injury changes. 83 active prospects (88 entries, 5 withdrawn).
+
+- Tyran Stokes stays cleared: Kansas's Covers injury list no longer includes him (it lists only Parker Jr., Council Jr., and Mordini).
+- Nikolas Khamenia is still listed "Out - Foot" (6-8 weeks), so he stays at 19 games.
+- Unchanged: McCoy Jr. (Torn ACL, 81), Avdalas (Fractured Wrist, 19), Toppin (withdrawn, Torn ACL, 38). The Covers page cut off before North Carolina, and Michigan's second entry wasn't visible.
+
+Sources checked: [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 7, partial read); [ESPN Dec 3 mock](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks) (already incorporated); [Hoops HQ mock](https://www.hoopshq.com/nba-draft/hoops-hq-2027-nba-mock) (no update); [Bleacher Report on Woo mock](https://bleacherreport.com/articles/25540885-new-2027-nba-mock-draft-drops-espns-jeremy-woo-landing-spots-tyran-stokes-more-revealed); [CBS mock drafts](https://www.cbssports.com/nba/draft/mock-draft/).
+
 ## 2026-12-07 — Daily update
 One injury update (Avdalas decremented). No new draft boards, no rank changes, no additions, no withdrawals. 83 active prospects (88 entries, 5 withdrawn).
 
