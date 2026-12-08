@@ -2,6 +2,27 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-08 — Daily update (second check)
+5 prospects added from Bleacher Report's new two-round mock (Dec 8). Ivisic's injury timeline shortened. No withdrawals, no consensus rank changes. 88 active prospects (93 entries, 5 withdrawn).
+
+### Added
+- **#30 Mercy Miller** (Houston, SG, 6-4): B/R #22 and FanSided top 100 #37. Efficient off-ball scorer who just put up 34 points vs Texas State. [B/R](https://bleacherreport.com/articles/25539467-new-2027-nba-mock-draft-full-2-round-predictions), [FanSided](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december).
+- **#37 Jake Hall** (New Mexico, SG, 6-4): B/R #36 and FanSided #38. Breakout shotmaker. UNM gives a March 14 birthday; the year (2006) is inferred from his class and the age both boards list. [B/R](https://bleacherreport.com/articles/25539467-new-2027-nba-mock-draft-full-2-round-predictions), [FanSided](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december).
+- **#40 Tim Ibukunoluwa** (Siena, PF, 6-8): B/R #20 and FanSided #60. Australian freshman leading all freshmen in scoring. He plays D1, so international is false. Birth date not found; age 19 per both boards. [B/R](https://bleacherreport.com/articles/25539467-new-2027-nba-mock-draft-full-2-round-predictions), [FanSided](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december).
+- **#53 Mason Falslev** (Utah State, SG, 6-4): B/R #49 and ESPN mock #57. Productive senior creator. [B/R](https://bleacherreport.com/articles/25539467-new-2027-nba-mock-draft-full-2-round-predictions), [ESPN](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks).
+- **#55 Baye Ndongo** (Pittsburgh, PF, 6-9): B/R #54 and ESPN mock #55. Senior post scorer and offensive rebounder. [B/R](https://bleacherreport.com/articles/25539467-new-2027-nba-mock-draft-full-2-round-predictions), [ESPN](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks).
+- All five use ESPN's transparent headshots. Each was slotted near the average of their two board positions, and everyone below them shifts down.
+- Not added (only on one current board's top 60): Sebastian Rancik, Collin Chandler, Roman Domon, Sam Lewis, Paulius Murauskas, Cruz Davis, Alvaro Folgueiras, Kellen Thames, Marc-Owen Fodzo Dada, Amani Hansberry, Bastien Grasshoff, Mouhamed Faye, Somto Cyril, Finley Bizjack.
+
+### Rank changes
+- None by consensus. B/R alone has some movers (Christian Collins #11, Cheickh Niang #16, Toni Bryant #19), but one outlet isn't enough to move them.
+
+### Injuries
+- **Updated: Zvonimir Ivisic** (Illinois, now #78 after the additions): Shoulder Injury, 10→3 games, now that there is a short-term timeline. He hurt his right shoulder Dec 4 vs UConn and is out vs Minnesota Dec 8, possibly also vs Penn State Dec 12. Underwood called it short-term. [Daily Illini](https://dailyillini.com/sports-stories/mens-sports/men-basketball/2026/12/07/zvonimir-ivisic-right-shoulder-injury/), [Covers](https://www.covers.com/sport/basketball/ncaab/injuries).
+- Unchanged: McCoy Jr. (Torn ACL, 81), Avdalas (19), Khamenia (Foot Injury, 19), Toppin (withdrawn, Torn ACL, 38).
+
+Sources checked: [B/R Dec 8 two-round mock](https://bleacherreport.com/articles/25539467-new-2027-nba-mock-draft-full-2-round-predictions); [ESPN Dec 3 mock](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks); [FanSided Dec 4 top 100](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december); [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 8); [Yahoo on ESPN mock](https://sports.yahoo.com/nba/articles/2027-nba-mock-draft-sixers-151327770.html); ESPN team roster API (heights, weights, hometowns); RealGM (birth dates).
+
 ## 2026-12-08 — Daily update
 New injury: Zvonimir Ivisic (Illinois, #73) shoulder. No new draft boards, no rank changes, no additions, no withdrawals. 83 active prospects (88 entries, 5 withdrawn).
 
