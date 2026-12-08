@@ -2,6 +2,22 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-08 — Daily update
+New injury: Zvonimir Ivisic (Illinois, #73) shoulder. No new draft boards, no rank changes, no additions, no withdrawals. 83 active prospects (88 entries, 5 withdrawn).
+
+### Injuries
+- **NEW: Zvonimir Ivisic** (Illinois, #73): Shoulder Injury, gamesRemaining 10. Right shoulder injury suffered Dec 5 during Illinois' 90-68 win over UConn (#16); pulled mid-first half, spent the remainder of the game in a sling. Coach Brad Underwood: "Hurt his shoulder. All I know is he ran into a screen. I don't know anything more than that other than he couldn't go." Covers (Dec 6/7): Out — Shoulder. Action Network (Dec 7): Out — undisclosed, out for Dec 8 at Minnesota. gamesRemaining set to 10 (severity unknown; will update when timeline is confirmed).
+- Unchanged: Brandon McCoy Jr. (Michigan, #20, Torn ACL, 81 games); Neoklis Avdalas (North Carolina, #74, Undisclosed, 19 games); Nikolas Khamenia (UConn, #76, Foot Injury, 19 games); JT Toppin (withdrawn, Torn ACL, 38 games).
+- Note on Solo Ball (UConn, withdrawn): Covers lists him as "Questionable — Leg" (Dec 3). His April 2026 medical redshirt for 2026-27 stands per original source (NBC Sports); listing may be a residual tracking artifact. Status unchanged.
+- No games played Dec 7 by any tracked team (ESPN NCAAB scoreboard Dec 7: only Iowa–Indiana and Ole Miss–W&M). Dec 8 games (Illinois at Minnesota, UConn vs MVSU, Texas Tech vs Omaha) are all scheduled for evening EST and have not yet been played.
+
+### Boards checked — no updates
+- Tankathon big board: "Rankings updated 10 days ago" (~Nov 28), no new update.
+- ESPN Dec 3 mock (#50596923) and No Ceilings V3 (Dec 2, /p/2027-nba-draft-big-board-v3): already incorporated. No new boards found for Dec 7–8.
+- Bleacher Report, CBS Sports, FanSided, NBA Draft Room: no new publications since last incorporation.
+
+Sources checked: [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 7–8); [Action Network NCAAB injuries](https://www.actionnetwork.com/ncaab/injury-report) (Dec 7); [BoydsBets NCAAB injuries](https://www.boydsbets.com/ncaa-basketball-injuries/) (Covers-sourced, Dec 5); [ClutchPoints — Ivisic injury update](https://clutchpoints.com/ncaa-basketball/illinois-basketball-news-brad-underwood-zvonimir-ivisic-injury-update) (Dec 5); ESPN NCAAB scoreboard Dec 7 and Dec 8 (via Alexandria/ESPN API, confirmed tracked-team game schedule).
+
 ## 2026-12-07 — Daily update (second check)
 No changes. No new boards or mocks since this morning's check, and no injury changes. 83 active prospects (88 entries, 5 withdrawn).
 
