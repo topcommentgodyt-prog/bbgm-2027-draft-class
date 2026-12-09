@@ -2,6 +2,11 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-09 — Daily update
+No changes. No new boards beyond those already blended, no rank moves, no additions, no withdrawals, no injury changes. 88 active prospects (93 entries, 5 withdrawn).
+
+Sources checked: [FanSided top 100](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december) (Christopher Kline, Dec 4; unchanged, already blended); [B/R Woo/ESPN top-10 mock](https://bleacherreport.com/articles/25540885-new-2027-nba-mock-draft-drops-espns-jeremy-woo-landing-spots-tyran-stokes-more-revealed) (Mike Chiari, Dec 3; unchanged, already blended); [B/R Wasserman 2-round mock](https://bleacherreport.com/articles/25534075-new-2027-nba-mock-draft-full-2-round-predictions-pro-comps) (Nov 17; older, already blended). Not reachable this run (fetch permission refused): Tankathon big board, CBS Sports mock, No Ceilings NBA, Covers NCAAB injuries, HoopsHQ injury watch, ESPN top 100. Injuries therefore carried over unchanged and unverified today: McCoy Jr. (Torn ACL, 81), Avdalas (19), Khamenia (Foot Injury, 19), Ivisic (Shoulder, 3), Toppin (withdrawn, Torn ACL).
+
 ## 2026-12-08 — Daily update (second check)
 5 prospects added from Bleacher Report's new two-round mock (Dec 8). Ivisic's injury timeline shortened. No withdrawals, no consensus rank changes. 88 active prospects (93 entries, 5 withdrawn).
 
