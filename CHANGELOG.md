@@ -2,6 +2,11 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-10 — Daily update
+No changes. No new boards beyond those already blended, no rank moves, no additions, no withdrawals, no injury changes. 88 active prospects (93 entries, 5 withdrawn).
+
+Sources checked: [Tankathon big board](https://tankathon.com/big-board) ("Rankings updated 12 days ago", ~Nov 28; unchanged, already blended); [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 10 report; McCoy Jr. Out - Knee (ACL) season; Avdalas Out - Undisclosed, extended absence; Khamenia Out - Foot, 6-8 weeks from Nov 8; Ivisic Questionable - Shoulder, Dec 6; Toppin Out - Knee (ACL)); web searches for new FanSided, B/R, ESPN and CBS boards found only already-blended pieces (FanSided Dec 4, B/R Dec 3 and Dec 8, ESPN Dec 3). Not reachable this run (fetch permission refused): CBS Sports mock, No Ceilings NBA, HoopsHQ injury watch, ESPN top 100. gamesRemaining values carried over unchanged (not re-counted for games played since Dec 8).
+
 ## 2026-12-09 — Daily update
 No changes. No new boards beyond those already blended, no rank moves, no additions, no withdrawals, no injury changes. 88 active prospects (93 entries, 5 withdrawn).
 
