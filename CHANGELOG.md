@@ -2,6 +2,11 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-11 — Daily update
+No changes. No rank moves, additions, withdrawals or injury changes were supported by what could be read this run. 88 active prospects (93 entries, 5 withdrawn).
+
+Sources checked: [FanSided top 100](https://fansided.com/nba/2027-nba-draft-big-board-top-100-prospects-in-early-december) (Christopher Kline, published Dec 4, modified Dec 9; top 16 read in full, ranks 17-60 from a lossy summary; it calls Quentin Coleman a new No. 1 over Tyran Stokes, but with no copy of the Dec 4 version to diff and a single board, no consensus change was made); [ESPN initial top 100 on ABC7](https://abc7.com/post/2027-nba-draft-big-board-rankings-top-100-prospects/20017483/) (Jeremy Woo, Nov 5; old, not a new board). Not reachable this run (fetch permission not granted): Tankathon big board, ESPN mock/top 100, CBS Sports mock, No Ceilings NBA, Covers NCAAB injuries, HoopsHQ injury watch. Injuries therefore carried over unchanged and unverified today: McCoy Jr. (Torn ACL, 81), Avdalas (19), Khamenia (Foot Injury, 19), Ivisic (Shoulder, 3), Toppin (withdrawn, Torn ACL). gamesRemaining values not re-counted.
+
 ## 2026-12-10 — Daily update
 No changes. No new boards beyond those already blended, no rank moves, no additions, no withdrawals, no injury changes. 88 active prospects (93 entries, 5 withdrawn).
 
