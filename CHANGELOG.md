@@ -2,6 +2,11 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-14 — Daily update
+No changes. No rank moves, additions, withdrawals or injury changes were supported by what could be read this run. 88 active prospects (93 entries, 5 withdrawn).
+
+Sources checked: [Tankathon big board](https://tankathon.com/big-board) ("Player Rankings updated 16 days ago", ~Nov 28; unchanged, already blended; top 4 Stokes, Coleman, Holt, Smith Jr.); [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 14 report; McCoy Jr. Out - Knee (ACL), season; Avdalas Out - Undisclosed, extended absence; Khamenia Out - Foot, 6-8 weeks from Nov 8; Toppin Out - Knee (ACL), eyeing start of Big 12 play; no status changes for tracked prospects; Ivisic is no longer listed on the page, but a single omission is not treated as a clearance, so his Shoulder entry is carried over unchanged); web searches for new 2027 mock and big boards surfaced only already-blended pieces (CBS, B/R, ESPN, SI, nbadraft.net, FanSided; nothing newer than the Dec 12 entry). Not reachable this run (page fetch permission not answered): CBS Sports mock, ESPN top 100/mock, Bleacher Report, FanSided, No Ceilings NBA, HoopsHQ injury watch. gamesRemaining values not re-counted.
+
 ## 2026-12-13 — Daily update
 No changes. No rank moves, additions, withdrawals or injury changes were supported by what could be read this run. 88 active prospects (93 entries, 5 withdrawn).
 
