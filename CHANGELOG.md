@@ -2,6 +2,11 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-16 — Daily update
+No changes. No rank moves, additions, withdrawals or injury changes were supported by what could be read this run. 88 active prospects (93 entries, 5 withdrawn).
+
+Sources checked: web searches for 2027 mock drafts, top-100 boards and NCAAB injuries surfaced only already-blended pieces (CBS Sports mock, B/R Nov 17 and Dec mocks, ESPN/ABC7 top 100 from Nov 5, SI, nbadraft.net, FanSided Dec 4); nothing newer than the Dec 12 entry. Stokes injury coverage found was the Nov 18-19 bone bruise, already recorded as cleared. Not reachable this run (page fetch permission not answered): Tankathon big board, Covers NCAAB injuries. Not checked: ESPN top 100 refresh, Bleacher Report, CBS Sports mock, FanSided, No Ceilings NBA, HoopsHQ injury watch (page fetches unavailable). Injuries carried over unchanged and unverified today: McCoy Jr. (Torn ACL), Avdalas, Khamenia (Foot), Ivisic (Shoulder), Toppin (withdrawn, Torn ACL). gamesRemaining values not re-counted.
+
 ## 2026-12-15 — Daily update
 No changes. No rank moves, additions, withdrawals or injury changes were supported by what could be read this run. 88 active prospects (93 entries, 5 withdrawn).
 
