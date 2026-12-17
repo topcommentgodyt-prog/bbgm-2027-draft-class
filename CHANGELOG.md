@@ -2,6 +2,11 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-17 — Daily update
+No changes. No rank moves, additions, withdrawals or injury changes were supported by what could be read this run. 88 active prospects (93 entries, 5 withdrawn).
+
+Sources checked: web searches for 2027 mock drafts, big boards and NCAAB injuries surfaced only already-blended pieces (B/R mocks, CBS Sports mock, ESPN, SI, nbadraft.net, FanSided, ABC7/ESPN top 100 from Nov 5); nothing newer than the Dec 12 entry. Not reachable this run (page fetch permission not answered): Tankathon big board, Covers NCAAB injuries. Not checked: ESPN top 100 refresh, Bleacher Report, CBS Sports mock, FanSided, No Ceilings NBA, HoopsHQ injury watch (page fetches unavailable). Injuries carried over unchanged and unverified today: McCoy Jr. (Torn ACL), Avdalas, Khamenia (Foot), Ivisic (Shoulder), Toppin (withdrawn, Torn ACL). gamesRemaining values not re-counted.
+
 ## 2026-12-16 — Daily update
 No changes. No rank moves, additions, withdrawals or injury changes were supported by what could be read this run. 88 active prospects (93 entries, 5 withdrawn).
 
