@@ -2,6 +2,15 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-18 — Daily update
+Rank changes only: Tankathon's board refreshed (about Dec 17), so consensus was re-blended (previous consensus x2, Tankathon x1). 88 active prospects (93 entries, 5 withdrawn). 58 ranks shifted, 13 by 5+ spots; top 4 unchanged order (Stokes, Coleman, Holt, Smith Jr.).
+
+Rank changes (5+ spots): Obinna Ekezie Jr. 43->37, Alex Condon 54->48, Dash Daniels 58->53, Anthony Thompson 60->49, Trey McKenney 63->58, Baba Oladotun 70->65, Stefan Vaaks 74->69 (all up); Pryce Sandfort 34->43, Daniel Jacobsen 47->55, Johann Grunloh 71->76, plus Abdou Toure, Cheickh Niang, Kayden Mingo pushed down 5 by players moving ahead of them (unlisted on Tankathon). Smaller moves are re-sort ripple from these.
+
+Injuries: no changes. [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 18 report): McCoy Jr. Out - Knee (ACL), season; Avdalas Out - Undisclosed, extended; Khamenia Out - Foot, 6-8 weeks from Nov 8; Toppin Out - Knee (ACL), eyeing start of Big 12 play. gamesRemaining not re-counted.
+
+Sources checked: [Tankathon big board](https://tankathon.com/big-board) ("updated 1 day ago"; page showed ranks 1-79 only, so players not listed were left unblended rather than counted as missing; Quentin Coleman No. 1, Tyran Stokes No. 2; Ethan Brown (No. 19) is on this board only and was not added, needs a second board); [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries); web searches for new mocks surfaced only already-blended pieces (CBS, B/R, ESPN/ABC7 Nov 5, SI, nbadraft.net, FanSided). Not checked: ESPN top 100 refresh, No Ceilings NBA, HoopsHQ injury watch (page fetches not used this run).
+
 ## 2026-12-17 — Daily update
 No changes. No rank moves, additions, withdrawals or injury changes were supported by what could be read this run. 88 active prospects (93 entries, 5 withdrawn).
 
