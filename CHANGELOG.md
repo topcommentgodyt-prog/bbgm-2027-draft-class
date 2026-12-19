@@ -2,6 +2,11 @@
 
 Newest first. Each daily check adds an entry, even when nothing changed.
 
+## 2026-12-19 — Daily update
+No changes. No rank moves, additions, withdrawals or injury changes were supported by what could be read this run. 88 active prospects (93 entries, 5 withdrawn).
+
+Sources checked: [Tankathon big board](https://tankathon.com/big-board) ("Player Rankings updated 3 days ago"; unchanged since the Dec 18 blend; top 4 Coleman, Stokes, Holt, Smith Jr.; Ethan Brown (No. 19) and David Mirkovic (No. 20) appear on this board only and were not added, each needs a second top-60 board); [Covers NCAAB injuries](https://www.covers.com/sport/basketball/ncaab/injuries) (Dec 19 report; McCoy Jr. Out - Knee (ACL), season; Avdalas Out - Undisclosed, extended absence; Khamenia Out - Foot, 6-8 weeks from Nov 8; Toppin Out - Knee, eyeing start of Big 12 play; no status changes for tracked prospects; Ivisic not listed, carried over unchanged); web searches for new 2027 mocks and big boards surfaced only already-blended pieces (B/R, CBS, ESPN/ABC7 Nov 5, SI, nbadraft.net, FanSided, ClutchPoints, TSN); nothing newer than the Dec 18 entry. Not checked: ESPN top 100 refresh, No Ceilings NBA, HoopsHQ injury watch (no fetch this run). gamesRemaining values not re-counted.
+
 ## 2026-12-18 — Daily update
 Rank changes only: Tankathon's board refreshed (about Dec 17), so consensus was re-blended (previous consensus x2, Tankathon x1). 88 active prospects (93 entries, 5 withdrawn). 58 ranks shifted, 13 by 5+ spots; top 4 unchanged order (Stokes, Coleman, Holt, Smith Jr.).
 
